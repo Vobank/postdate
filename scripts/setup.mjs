@@ -242,7 +242,7 @@ if (mode === 'local') {
   config.url = /https:\/\/[^\s]+\.workers\.dev/.exec(deployed.stdout ?? '')?.[0];
 
   const listed = wrangler(['secret', 'list', '--format', 'json']);
-  let hasKey = false;
+  let hasKey;
   try {
     hasKey = JSON.parse(listed.stdout).some((secret) => secret.name === 'SECRET_KEY');
   } catch {

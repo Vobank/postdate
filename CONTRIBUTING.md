@@ -23,6 +23,7 @@ Before you push:
 
 ```sh
 npm run typecheck
+npm run lint   # once: npm ci --prefix lint
 npm test
 ```
 
