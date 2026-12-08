@@ -1,6 +1,6 @@
 {
   "name": "postdate",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Write a message now, have it delivered later. Self-hosted on Cloudflare Workers.",
   "license": "MIT",
