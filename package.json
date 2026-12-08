@@ -13,6 +13,7 @@
     "start": "node scripts/start.mjs",
     "types": "wrangler types",
     "typecheck": "wrangler types && tsc -p tsconfig.worker.json && tsc -p tsconfig.client.json",
+    "lint": "node lint/node_modules/eslint/bin/eslint.js -c lint/eslint.config.js .",
     "test": "vitest run"
   },
   "cloudflare": {

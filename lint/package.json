@@ -1,0 +1,13 @@
+{
+  "name": "postdate-lint",
+  "private": true,
+  "description": "ESLint toolchain, kept separate because typescript-eslint does not support the TypeScript 7 used by the project yet. Run it with `npm run lint` from the repository root.",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.75.0"
+  }
+}

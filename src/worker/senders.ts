@@ -112,6 +112,7 @@ const telegram: Sender = async (config, message) => {
     return await finish(response);
   } catch (error) {
     // The token is part of the URL; make sure it never ends up in a log line.
+    // eslint-disable-next-line preserve-caught-error -- the original error is dropped on purpose: its message may contain the bot token
     throw new Error(describeError(error).split(token).join('…'));
   }
 };
